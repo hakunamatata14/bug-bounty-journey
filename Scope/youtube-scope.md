@@ -1,4 +1,49 @@
-# YouTube Bug Bounty Scope
+## Day 002 — Access Control Research
+
+### Program
+Google and Alphabet Vulnerability Reward Program
+
+### Research Target
+YouTube web application
+
+### Research Category
+Broken Access Control / IDOR
+
+### Official Scope Reference
+https://bughunters.google.com/about/rules/google-friends/google-and-alphabet-vulnerability-reward-program-vrp-rules
+
+### Scope Notes
+- *.youtube.com is intended scope under the program rules.
+- Authentication and authorization flaws may qualify.
+- Exact feature and endpoint eligibility must be verified.
+- Testing will use researcher-owned accounts and data only.
+- No access to other users' private information.
+
+### Testing Status
+Not started — exact feature and endpoint pending verification.
+## Day 002 — Access Control Research
+
+### Program
+Google and Alphabet Vulnerability Reward Program
+
+### Research Target
+YouTube web application
+
+### Research Category
+Broken Access Control / IDOR
+
+### Official Scope Reference
+https://bughunters.google.com/about/rules/google-friends/google-and-alphabet-vulnerability-reward-program-vrp-rules
+
+### Scope Notes
+- *.youtube.com is listed as intended scope.
+- Authentication and authorization flaws may qualify.
+- Exact endpoint eligibility must be verified.
+- Testing will use only researcher-owned accounts and data.
+- No access to other users' private information.
+
+### Testing Status
+Not started — exact feature and endpoint pending verification.# YouTube Bug Bounty Scope
 
 ## Official Program
 https://bughunters.google.com/
@@ -37,3 +82,27 @@ https://bughunters.google.com/about/rules
 
 ## Last Reviewed
 14 December 2026
+
+## Day 002 — Access Control Research
+
+### Program
+Google and Alphabet Vulnerability Reward Program
+
+### Research Target
+YouTube web application
+
+### Research Category
+Broken Access Control / IDOR
+
+### Official Scope Reference
+https://bughunters.google.com/about/rules/google-friends/google-and-alphabet-vulnerability-reward-program-vrp-rules
+
+### Scope Notes
+- *.youtube.com is intended scope under the program rules.
+- Authentication and authorization flaws may qualify.
+- Exact feature and endpoint eligibility must be verified.
+- Testing will use researcher-owned accounts and data only.
+- No access to other users' private information.
+
+### Testing Status
+Not started — exact feature and endpoint pending verification.
